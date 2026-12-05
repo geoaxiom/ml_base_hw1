@@ -40,10 +40,10 @@
 
    * Реализована кастомная метрика `business_metric`, измеряющая долю прогнозов, отклоняющихся от фактической цены автомобиля не более чем на $10\%$:
      
+$$
+\mathrm{business\textunderscore metric}(y, \hat{y}) = \frac{1}{n}\sum_{i=1}^{n} \mathbb{1}\left[\frac{\lvert\hat{y}_i - y_i\rvert}{y_i} \le 0.1\right]
+$$
 
-     $$
-     \text{business\_metric}(y, \hat{y}) = \frac{1}{n}\sum_{i=1}^{n} \mathbb{1}\left[\frac{\vert{}\hat{y}_i - y_i\vert{}}{y_i} \le 0.1\right]
-     $$
 
    * Проведено итоговое сравнение всех обученных моделей на тестовой выборке.
 
